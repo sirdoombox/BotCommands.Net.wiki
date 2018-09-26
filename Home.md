@@ -1,5 +1,5 @@
 # BotCommands.Net Wiki.
-New? Try out [Getting Started](placeholder)
+New? Try out [Getting Started](https://github.com/sirdoombox/BotCommands.Net/wiki/Getting-Started)
 
 ### Important Articles
 [Rolling your own Parser](placeholder)
