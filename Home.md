@@ -3,5 +3,7 @@ New? Try out [Getting Started](https://github.com/sirdoombox/BotCommands.Net/wik
 
 ### Important Articles
 [Rolling your own Parser](placeholder)
+
 [Dependency Injection](placeholder)
+
 [Nesting Modules](placeholder)
